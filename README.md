@@ -94,9 +94,7 @@ Excel report, and the page itself (Streamlit's test runner).
 - Possible additions: connect straight to Shopify, WooCommerce, Daraz or Google Sheets instead of
   uploading; profit with cost prices; a weekly email of the numbers; logins for a team.
 
-## What I can build for you
+## Got a spreadsheet nobody reads?
 
-**A business dashboard from your data.** Send me the spreadsheet or export you already have (sales,
-stock, expenses, leads), and I'll turn it into a dashboard that answers your questions at a glance:
-what's selling, who your best customers are, where money comes from, and what next month looks like.
-It can read from your files, your shop or your database, and update itself.
+Send me an export of your sales, stock or expenses and I can turn it into a dashboard that answers
+the questions you actually have.
