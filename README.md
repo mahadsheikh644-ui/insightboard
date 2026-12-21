@@ -1,5 +1,7 @@
 # InsightBoard
 
+[![Tests](https://github.com/mahadsheikh644-ui/insightboard/actions/workflows/ci.yml/badge.svg)](https://github.com/mahadsheikh644-ui/insightboard/actions/workflows/ci.yml)
+
 **A sales dashboard from your own spreadsheet.** Upload the CSV or Excel export from your shop,
 POS or accounting software, and you get revenue and order numbers compared with the previous
 period, best sellers, best customers, cities, busy days, new vs returning customers, a 3-month
